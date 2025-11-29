@@ -1,0 +1,274 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+header {
+  background: #e63946;
+  color: white;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logodiv{
+    width: 100%;
+    height: 6vw;
+    background-color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+}
+
+.logodiv h3{
+    margin-left: 30px;
+    align-self: center;
+    color: blue;
+}
+
+.bmslogo{
+    height: 100%;
+    margin-left: 20vw;
+
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.hero {
+  background: #264653;
+  color: white;
+  /* padding: 80px 20px; */
+  text-align: center;
+  height: 30vw;
+}
+
+.hero img{
+    width: 100%;
+    height: 160%;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+.hero h1 {
+  margin: 0;
+  font-size: 42px;
+}
+.section {
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+  color: black;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#page2 {
+    height: 40vw;
+    width: 100%;
+    background-image: url("/Images/sampleimg2.jpg");   /* add your image here */
+    background-size: cover;                    /* makes image fill the whole area */
+    background-position: center;               /* centers the image */
+    background-repeat: no-repeat;              /* prevents repeating */
+    display: flex;
+}
+#WhoweAre{
+    height: 75%;
+    width: 70%;
+    background-color: #ffffffbe;
+    margin: auto;
+    justify-content: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* text-align: center; */
+    font-size: 23px;
+}
+
+#WhoweAre h1{
+    margin: 10px;
+    color: blue;
+    justify-content: none;
+}
+
+
+footer {
+  background: #1d3557;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  margin-top: 40px;
+}
+.btn {
+  background: #e63946;
+  padding: 10px 18px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* ----------------------------- */
+/*   RESPONSIVE FOR TABLETS      */
+/* ----------------------------- */
+@media (max-width: 1024px) {
+    
+    .logodiv {
+        height: 10vw;
+    }
+
+    .logodiv h3 {
+        font-size: 20px;
+        margin-left: 20px;
+    }
+
+    .bmslogo {
+        margin-left: 10vw;
+        height: 80%;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    #WhoweAre {
+        width: 85%;
+        font-size: 20px;
+    }
+
+    #page2 {
+        height: 60vw;
+    }
+}
+
+/* ----------------------------- */
+/*   RESPONSIVE FOR MOBILE       */
+/* ----------------------------- */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 5px 0;
+        font-size: 16px;
+    }
+
+    .logodiv {
+        height: 16vw;
+        justify-content: center;
+    }
+
+    .logodiv h3 {
+        font-size: 18px;
+        margin-left: 5px;
+    }
+
+    .bmslogo {
+        margin-left: 5vw;
+        height: 70%;
+    }
+
+    .hero {
+        height: auto;
+        padding: 25px 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero img {
+        height: auto;
+    }
+
+    #page2 {
+        height: 90vw;
+    }
+
+    #WhoweAre {
+        width: 90%;
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* ----------------------------- */
+/*   VERY SMALL MOBILE (Phones)  */
+/* ----------------------------- */
+@media (max-width: 480px) {
+
+    .logodiv {
+        height: 20vw;
+    }
+
+    .logodiv h3 {
+        font-size: 16px;
+    }
+
+    .bmslogo {
+        height: 60%;
+        margin-left: 2vw;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    #WhoweAre {
+        font-size: 16px;
+        text-align: center;
+    }
+    #WhoweAre h1{
+        font-size: 25px;
+        
+    }
+
+    #page2 {
+        height: 120vw;
+    }
+}
+
